@@ -32,3 +32,9 @@
 ## 2026-11-27 – PV-Monteur: App jetzt, Offline-Version (.exe/Stick) eingeplant
 - Für die ersten Kunden (Pilot IWS GmbH) wird PV-Monteur als installierbare Web-App ausgeliefert (PC über Chrome/Edge, Handy über Startbildschirm).
 - Eine echte Offline-Variante als Windows-Programm (.exe) bzw. auf dem Stick ist als nächstes größeres PV-Monteur-Projekt eingeplant. Vor dem Bau ein Konzept: Datenhaltung lokal, Sicherung, Updates, Abgleich mit dem Server, Lizenz/Zugänge.
+
+## 2026-12-03 – Signal AI und Arbeitsmarkt-Radar (Konzepte Arbeitsagentur)
+- Andre hat freigegeben: `signal-ai=/opt/signal-ai` und `arbeitsmarkt-radar=/var/www/arbeitsmarkt-radar` stehen in `server/projekte.conf`.
+- Signal AI bleibt die Menschen-Seite (Fragebogen, Profil, Hauptbremse, Maßnahme, PDF). Die Markt-Seite wird als eigenes Projekt „Arbeitsmarkt-Radar“ gebaut; SignalFlow AI wird nicht wiederbelebt.
+- Signal AI: Die vorhandenen, nicht committeten Änderungen (`prisma/schema.prisma`, `docker-compose.override.yml`) gehören Andre und werden von Claude Code weder committet noch verändert. Arbeiten nur auf eigenem Zweig.
+- Andre erledigt am 04.12.2026 selbst: Datenbank-Passwort aus `docker-compose.yml` in `.env` verschieben und ändern, Prüfung der offenen Änderungen, Freischaltung der Domains, Neubau/Neustart der Container.
