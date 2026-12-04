@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Für Betriebe – Umstieg Südwestsachsen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F1}
+a{color:#0E6B57}a:hover{color:#0A4F40}
+input,select,textarea{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #17212B; background: #F6F5F1; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E0D8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #17212B">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0E6B57"></rect><path d="M9 21 L15 11 L19 17 L23 13" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px">Umstieg Südwestsachsen</span>
+</a>
+<a href="Main.dc.html" style="font-size: 15px; font-weight: 500">← Zur Startseite</a>
+</div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 24px">
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9A4A00">Für Betriebe</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.08; font-weight: 700; max-width: 820px">Sie suchen Leute oder eine Nachfolge? Wir bringen sie Ihnen.</h1>
+<p style="margin: 20px 0 0; font-size: 19px; line-height: 1.5; color: #3A4652; max-width: 720px">Erfahrene Fachkräfte aus Autoindustrie und Büro wechseln gerade den Beruf. Wir bereiten sie gezielt auf Ihren Betrieb vor. Die Kurse zahlt in der Regel die Agentur für Arbeit.</p>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 72px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 22px"><strong style="font-size: 17px">Fachkräfte für Energie und Elektro</strong><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: #3A4652">Vorqualifiziert für PV, Speicher, Wärmepumpe oder Elektroinstallation. Erst Probearbeit, dann Einstellung, auf Wunsch mit Lohnkostenzuschuss.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 22px"><strong style="font-size: 17px">Nachfolge für Ihren Betrieb</strong><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: #3A4652">Wir suchen Meister und Techniker aus der Region, die übernehmen wollen, und begleiten die Übergabe.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 22px"><strong style="font-size: 17px">KI im Büro, mit Ihren Leuten</strong><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: #3A4652">Ihre Mitarbeitenden lernen, KI zu steuern. Bei weniger als 50 Beschäftigten bis zu 100 % gefördert.</p></div>
+<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: #3A4652">Lieber direkt reden? <strong>[TELEFON]</strong>. Wir kommen auch für 30 Minuten bei Ihnen vorbei.</p>
+</div>
+
+<div style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px">
+<sc-if value="{{gesendet}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; gap: 12px">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0E6B57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m8 12 3 3 5-6"></path></svg>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Danke, Ihr Bedarf ist angekommen.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4652">Wir melden uns innerhalb von zwei Werktagen auf dem Weg, den Sie gewählt haben.</p>
+<button type="button" onClick="{{zurueck}}" style="align-self: flex-start; margin-top: 8px; font: 600 15px Inter, sans-serif; padding: 12px 18px; border-radius: 10px; border: 1.5px solid #17212B; background: #FFFFFF; color: #17212B; cursor: pointer">Weiteren Bedarf melden</button>
+</div>
+</sc-if>
+<sc-if value="{{offen}}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{senden}}" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Bedarf melden</h2>
+<fieldset style="border: 0; padding: 0; margin: 0"><legend style="font-weight: 600; font-size: 15px; margin-bottom: 10px">Was suchen Sie?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{felder}}" as="f" hint-placeholder-count="4"><button type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="{{f.style}}">{{f.label}}</button></sc-for>
+</div></fieldset>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Name des Betriebs<input required style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">PLZ und Ort<input required style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Ansprechpartner/in<input required style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Anzahl gesuchter Personen<input type="number" min="1" value="1" style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Telefon<input type="tel" style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">E-Mail<input type="email" style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Was soll die Person können? (optional)<textarea rows="4" style="padding: 12px; border: 1.5px solid #C9C6BB; border-radius: 8px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #3A4652"><input type="checkbox" required style="width: 20px; height: 20px; margin-top: 2px; flex: none">Sie dürfen mich zu meiner Anfrage per Telefon oder E-Mail kontaktieren. Die Einwilligung kann ich jederzeit widerrufen. Hinweise in der <a href="#">Datenschutzerklärung</a>.</label>
+<button type="submit" style="align-self: flex-start; background: #0E6B57; color: #FFFFFF; border: 0; font: 700 17px Inter, sans-serif; padding: 16px 28px; border-radius: 10px; cursor: pointer; min-height: 48px">Bedarf absenden</button>
+</form>
+</sc-if>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E2E0D8; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #55606B">
+<span>Ein Angebot von unternehmensdigitalisierung.io</span>
+<span style="display: flex; gap: 20px"><a href="#">Impressum</a><a href="#">Datenschutz</a></span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { gewaehlt: ['energie'], gesendet: false }; }
+  renderVals() {
+    const on = 'font: 600 15px Inter, sans-serif; padding: 12px 16px; border-radius: 10px; border: 1.5px solid #0E6B57; background: #E3F1EC; color: #0A4F40; cursor: pointer; min-height: 44px';
+    const off = 'font: 600 15px Inter, sans-serif; padding: 12px 16px; border-radius: 10px; border: 1.5px solid #C9C6BB; background: #FFFFFF; color: #17212B; cursor: pointer; min-height: 44px';
+    const F = [['energie', 'Fachkräfte Energie/Elektro'], ['nachfolge', 'Nachfolge'], ['ki', 'KI im Büro'], ['umwelt', 'Umwelt/Stadtdienste']];
+    const g = this.state.gewaehlt;
+    return {
+      felder: F.map(([id, label]) => { const a = g.includes(id); return { label, on: a, style: a ? on : off, pick: () => this.setState({ gewaehlt: a ? g.filter((x) => x !== id) : g.concat(id) }) }; }),
+      gesendet: this.state.gesendet,
+      offen: !this.state.gesendet,
+      senden: (e) => { e.preventDefault(); this.setState({ gesendet: true }); },
+      zurueck: () => this.setState({ gesendet: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
