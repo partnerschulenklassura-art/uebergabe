@@ -38,7 +38,7 @@ Grundsatz R1: Eingang sind nur Werte des Monteurs. Jede berechnete Zahl trägt `
 
 ## Erwartung Referenzfall A (`referenzfall-a-auslese.json`) – Abnahmetest D10
 - Referenz 402 W/kWp (Median 5.5, 7.4, 6.3, 6.5, 4.2); Σ P 59,2 kW, Soll ≈ 89,5 kW (WR in Betrieb) → 66 %.
-- Stark eingeschränkt: 1.1 (35 %), 1.2 (46 %), 2.1 (26 %), 3.1 (21 %), 4.1 (43 %), 5.2 (33 %), 6.1 (20 %), 7.1 (24 %), 7.2 (50 % gerundet, 49,6 %).
+- Stark eingeschränkt: 1.1 (35 %), 1.2 (46 %), 2.1 (26 %), 3.1 (21 %), 4.1 (43 %), 5.2 (33 %), 6.1 (20 %), 7.1 (24 %), 7.2 (49,5 %).
 - Eingeschränkt: 2.2 (52 %), 5.1 (79 %), 6.2 (61 %).
 - In Ordnung: 3.2, 4.2, 5.3, 5.5, 6.3, 6.4, 6.5, 7.4.
 - DG-7 (M-KREUZ): 1.1, 1.2, 2.1, 3.1, 4.1, 6.1, 7.1.
