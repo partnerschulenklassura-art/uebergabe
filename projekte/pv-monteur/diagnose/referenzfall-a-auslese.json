@@ -1,0 +1,689 @@
+{
+ "beschreibung": "Referenzfall A: Carportanlage 246,89 kWp, IBN 2011, 22 Stringwechselrichter Power-One/ABB Aurora PVI-10.0/12.5 (Reihe x, Position y = WR x.y), Module ca. 230-235 Wp poly. Display-Auslese je MPP-Eingang. Werte so, wie der Monteur sie notiert hat (null = nicht abgelesen), inkl. echter Ablesefehler. Anonymisiert, keine Personen- oder Ortsdaten.",
+ "anlage": {
+  "leistung_kwp": 246.89,
+  "inbetriebnahme_jahr": 2011,
+  "modul_wp_typisch": [
+   230,
+   235
+  ],
+  "modul_uoc_stc_v": 37.0,
+  "modul_isc_stc_a": 8.4,
+  "modul_vmpp_v": 30.0,
+  "verschattung": "keine, außer evtl. Reihe 5 Position 1 Eingang 1 zeitweise"
+ },
+ "messung": {
+  "datum": "2026-12-02",
+  "uhrzeit": "13:00-14:00",
+  "wetter": "sonnig, wolkenlos",
+  "lufttemperatur_c": 0,
+  "wind": "stark",
+  "einstrahlung_w_m2": null,
+  "verschmutzung": "stark",
+  "quelle": "Display-Auslese je WR; Riso und Ableitstrom am Display (Nachtrag 03.12.)"
+ },
+ "messung_nachtrag": {
+  "datum": "2026-12-03",
+  "wetter": "ganztägig Nebel",
+  "wr": "5.4",
+  "eingaenge": [
+   {
+    "nr": 1,
+    "u_v": 431,
+    "i_a": 0.4
+   },
+   {
+    "nr": 2,
+    "u_v": 502,
+    "i_a": 0.1
+   }
+  ],
+  "ac_strom_a": 1.4,
+  "riso_mohm": 6.19,
+  "ableitstrom_ma": 0
+ },
+ "wechselrichter": [
+  {
+   "wr": "1.1",
+   "kv": 1,
+   "reihe": 1,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 8.93,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 569,
+     "u_v": 547,
+     "i_a": 1
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 684,
+     "u_v": 581,
+     "i_a": 1
+    }
+   ],
+   "ac_strom_a": 1.8,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "1.2",
+   "kv": 1,
+   "reihe": 1,
+   "position_in_reihe": 2,
+   "typ": "PVI-10.0",
+   "kwp": 8.93,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 780,
+     "u_v": 636,
+     "i_a": 1.2
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 884,
+     "u_v": 611,
+     "i_a": 1.5
+    }
+   ],
+   "ac_strom_a": 2.5,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "2.1",
+   "kv": 1,
+   "reihe": 2,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 9.43,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 21,
+     "p_w": 362,
+     "u_v": 611,
+     "i_a": 0.6
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 20,
+     "p_w": 626,
+     "u_v": 632,
+     "i_a": 1
+    }
+   ],
+   "ac_strom_a": 1.5,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "2.2",
+   "kv": 1,
+   "reihe": 2,
+   "position_in_reihe": 2,
+   "typ": "PVI-10.0",
+   "kwp": 11.27,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 1240,
+     "u_v": 597,
+     "i_a": 2.1
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 1096,
+     "u_v": 593,
+     "i_a": 1.9
+    }
+   ],
+   "ac_strom_a": 3.5,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "3.1",
+   "kv": 1,
+   "reihe": 3,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 8.93,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 353,
+     "u_v": 663,
+     "i_a": 0.6
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 392,
+     "u_v": 606,
+     "i_a": 0.7
+    }
+   ],
+   "ac_strom_a": 1.5,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "3.2",
+   "kv": 1,
+   "reihe": 3,
+   "position_in_reihe": 2,
+   "typ": "PVI-10.0",
+   "kwp": 8.93,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 2168,
+     "u_v": 484,
+     "i_a": 4.3
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 1098,
+     "u_v": 467,
+     "i_a": 2.3
+    }
+   ],
+   "ac_strom_a": 4.6,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "4.1",
+   "kv": 2,
+   "reihe": 4,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 8.74,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 650,
+     "u_v": 442,
+     "i_a": 1.6
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 871,
+     "u_v": 580,
+     "i_a": 1
+    }
+   ],
+   "ac_strom_a": 2.2,
+   "riso_mohm": 20,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "4.2",
+   "kv": 2,
+   "reihe": 4,
+   "position_in_reihe": 2,
+   "typ": "PVI-10.0",
+   "kwp": 8.74,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 1394,
+     "u_v": 577,
+     "i_a": 2.6
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 19,
+     "p_w": 1944,
+     "u_v": 598,
+     "i_a": 1.8
+    }
+   ],
+   "ac_strom_a": 3.7,
+   "riso_mohm": 17.9,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "5.1",
+   "kv": 2,
+   "reihe": 5,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 9.66,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 21,
+     "p_w": 1194,
+     "u_v": 578,
+     "i_a": 2
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 21,
+     "p_w": 1863,
+     "u_v": null,
+     "i_a": null
+    }
+   ],
+   "ac_strom_a": 4.1,
+   "riso_mohm": 4.3,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "5.2",
+   "kv": 2,
+   "reihe": 5,
+   "position_in_reihe": 2,
+   "typ": "PVI-12.5",
+   "kwp": 14.26,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 370,
+     "u_v": null,
+     "i_a": null
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 16,
+     "p_w": 1500,
+     "u_v": 490,
+     "i_a": 3
+    }
+   ],
+   "ac_strom_a": 2.6,
+   "riso_mohm": 2.2,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "5.3",
+   "kv": 2,
+   "reihe": 5,
+   "position_in_reihe": 3,
+   "typ": "PVI-12.5",
+   "kwp": 14.26,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2840,
+     "u_v": null,
+     "i_a": null
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 16,
+     "p_w": 2450,
+     "u_v": 500,
+     "i_a": 5.11
+    }
+   ],
+   "ac_strom_a": 7.2,
+   "riso_mohm": 5.7,
+   "ableitstrom_ma": 4
+  },
+  {
+   "wr": "5.4",
+   "kv": 2,
+   "reihe": 5,
+   "position_in_reihe": 4,
+   "typ": "PVI-12.5",
+   "kwp": 14.26,
+   "status": "nicht_angeschlossen_am_messtag",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": null,
+     "u_v": null,
+     "i_a": null
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 16,
+     "p_w": null,
+     "u_v": null,
+     "i_a": null
+    }
+   ],
+   "ac_strom_a": null,
+   "riso_mohm": null,
+   "ableitstrom_ma": null
+  },
+  {
+   "wr": "5.5",
+   "kv": 2,
+   "reihe": 5,
+   "position_in_reihe": 5,
+   "typ": "PVI-12.5",
+   "kwp": 13.8,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 3058,
+     "u_v": null,
+     "i_a": null
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 3086,
+     "u_v": 452,
+     "i_a": null
+    }
+   ],
+   "ac_strom_a": 8.6,
+   "riso_mohm": 10.6,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "6.1",
+   "kv": 3,
+   "reihe": 6,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 9.87,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 21,
+     "p_w": 400,
+     "u_v": 68,
+     "i_a": 0.6
+    },
+    {
+     "nr": 2,
+     "straenge": 1,
+     "module_je_strang": 21,
+     "p_w": 398,
+     "u_v": 679,
+     "i_a": 0.6
+    }
+   ],
+   "ac_strom_a": 1.71,
+   "riso_mohm": 9,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "6.2",
+   "kv": 3,
+   "reihe": 6,
+   "position_in_reihe": 2,
+   "typ": "PVI-12.5",
+   "kwp": 14.1,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 700,
+     "u_v": 492,
+     "i_a": 1.4
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2750,
+     "u_v": 675,
+     "i_a": 6
+    }
+   ],
+   "ac_strom_a": 5,
+   "riso_mohm": 3.7,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "6.3",
+   "kv": 3,
+   "reihe": 6,
+   "position_in_reihe": 3,
+   "typ": "PVI-12.5",
+   "kwp": 14.1,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2909,
+     "u_v": 464,
+     "i_a": 6.1
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2765,
+     "u_v": 651,
+     "i_a": 5.9
+    }
+   ],
+   "ac_strom_a": 7.9,
+   "riso_mohm": 5.9,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "6.4",
+   "kv": 3,
+   "reihe": 6,
+   "position_in_reihe": 4,
+   "typ": "PVI-12.5",
+   "kwp": 14.1,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2670,
+     "u_v": 466,
+     "i_a": 5.7
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2513,
+     "u_v": 465,
+     "i_a": 5.5
+    }
+   ],
+   "ac_strom_a": 7.5,
+   "riso_mohm": 2.1,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "6.5",
+   "kv": 3,
+   "reihe": 6,
+   "position_in_reihe": 5,
+   "typ": "PVI-12.5",
+   "kwp": 14.1,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2730,
+     "u_v": 460,
+     "i_a": 5.9
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2805,
+     "u_v": 465,
+     "i_a": 6
+    }
+   ],
+   "ac_strom_a": 7.8,
+   "riso_mohm": 11.5,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "7.1",
+   "kv": 3,
+   "reihe": 7,
+   "position_in_reihe": 1,
+   "typ": "PVI-10.0",
+   "kwp": 10.12,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 16,
+     "p_w": 352,
+     "u_v": 695,
+     "i_a": 0.7
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 628,
+     "u_v": 469,
+     "i_a": 1.3
+    }
+   ],
+   "ac_strom_a": 1.7,
+   "riso_mohm": 7.4,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "7.2",
+   "kv": 3,
+   "reihe": 7,
+   "position_in_reihe": 2,
+   "typ": "PVI-10.0",
+   "kwp": 10.12,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 16,
+     "p_w": 1160,
+     "u_v": 523,
+     "i_a": 1.7
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 856,
+     "u_v": 504,
+     "i_a": 2.2
+    }
+   ],
+   "ac_strom_a": 3.1,
+   "riso_mohm": 8.5,
+   "ableitstrom_ma": 0
+  },
+  {
+   "wr": "7.3",
+   "kv": 3,
+   "reihe": 7,
+   "position_in_reihe": 3,
+   "typ": "PVI-10.0",
+   "kwp": 10.12,
+   "status": "nicht_vorhanden",
+   "ac_strom_a": null,
+   "riso_mohm": null,
+   "ableitstrom_ma": null
+  },
+  {
+   "wr": "7.4",
+   "kv": 3,
+   "reihe": 7,
+   "position_in_reihe": 4,
+   "typ": "PVI-10.0",
+   "kwp": 10.12,
+   "status": "in_betrieb",
+   "eingaenge": [
+    {
+     "nr": 1,
+     "straenge": 1,
+     "module_je_strang": 16,
+     "p_w": 1398,
+     "u_v": 502,
+     "i_a": 2.7
+    },
+    {
+     "nr": 2,
+     "straenge": 2,
+     "module_je_strang": 15,
+     "p_w": 2696,
+     "u_v": 463,
+     "i_a": 5.8
+    }
+   ],
+   "ac_strom_a": 5.5,
+   "riso_mohm": 16.6,
+   "ableitstrom_ma": 0
+  }
+ ]
+}
