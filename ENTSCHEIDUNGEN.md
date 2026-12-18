@@ -38,3 +38,10 @@
 - Signal AI bleibt die Menschen-Seite (Fragebogen, Profil, Hauptbremse, Maßnahme, PDF). Die Markt-Seite wird als eigenes Projekt „Arbeitsmarkt-Radar“ gebaut; SignalFlow AI wird nicht wiederbelebt.
 - Signal AI: Die vorhandenen, nicht committeten Änderungen (`prisma/schema.prisma`, `docker-compose.override.yml`) gehören Andre und werden von Claude Code weder committet noch verändert. Arbeiten nur auf eigenem Zweig.
 - Andre erledigt am 04.12.2026 selbst: Datenbank-Passwort aus `docker-compose.yml` in `.env` verschieben und ändern, Prüfung der offenen Änderungen, Freischaltung der Domains, Neubau/Neustart der Container.
+
+## 2026-12-18 – Laptop-Ordner ist Git-Clone
+- `~/Dokumente/Uebergabe` auf Andres Laptop ist ein Git-Clone dieses Repos. Der Laptop hat keinen eigenen GitHub-Zugang, sondern geht über den Server: Remote `origin` = `root@72.62.53.87:/root/uebergabe-relay.git` (Bare-Repo). Dessen Hook `post-receive` gibt jeden Push sofort mit dem Server-Deploy-Key an GitHub weiter.
+- Claude Desktop ruft nach dem Schreiben `~/.local/bin/ueb-sync "Nachricht"` auf: committen, Relay mit GitHub abgleichen, rebasen, pushen. Kein scp mehr.
+- `/root/uebergabe-relay.git` nicht löschen; der Watcher arbeitet weiter in `/root/uebergabe`.
+- `E-MAILS.md` bleibt nur lokal (in `.git/info/exclude`), damit Korrespondenz nicht ins Repo gelangt.
+- Der alte, nicht synchronisierte Ordnerstand liegt in `~/Dokumente/Uebergabe.vor-git-20261218` (darin auch der nie übergebene Auftrag `2026-11-21-1650-flux-lokal.md`).
