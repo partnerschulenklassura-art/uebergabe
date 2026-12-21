@@ -8,7 +8,7 @@ Grundsatz (R1 bleibt): Die Führung erzeugt keine Messwerte. Sie stellt Fragen, 
 |---|---|---|---|
 | FZ-1 | **Messbedingung erfragen** | jede AC-Spannungsmessung am Einspeisepunkt oder UV | Pflichtangaben je Messung: „Sicherung/Trenner des Abgangs: eingesetzt / gezogen“ und „Messseite: Netzseite (oben) / Abgangsseite (unten, Richtung UV)“. Fehlt eine Angabe, fragt die Maske nach, bevor AZ-1 rechnet. |
 | FZ-2 | **Fremdspannung aussortieren** | Sicherung gezogen **und** Abgangsseite | Messung als „eingekoppelte Spannung, sagt nichts über das Kabel“ kennzeichnen (Urteil `nicht_bewertbar`), nicht in AZ-1/AZ-2 verwenden. Hinweis H-AC-FREMDSPANNUNG: „Sicherung einsetzen (WR am UV aus) und erneut messen.“ |
-| FZ-3 | **Ablesung bestätigen** | U L-N > `diagnose_fz_u_max` (Vorschlag 1,1 Un = 253 V) oder U N-PE > `diagnose_fz_npe_max` (Vorschlag 50 V) | Kein Urteil, sondern Rückfrage „Wert bestätigen oder neu messen, ggf. mit zweitem Messgerät“. Erst der bestätigte Wert geht in die Bewertung. Beide Schwellen als Maschinenfelder, Bestätigung durch Andre offen. |
+| FZ-3 | **Ablesung bestätigen** | U L-N > `diagnose_fz_u_max` (1,1 Un = 253 V, bestätigt Andre 21.12.2026) oder U N-PE > `diagnose_fz_npe_max` (50 V, bestätigt Andre 21.12.2026) | Kein Urteil, sondern Rückfrage „Wert bestätigen oder neu messen, ggf. mit zweitem Messgerät“. Erst der bestätigte Wert geht in die Bewertung. Beide Schwellen als Maschinenfelder. |
 | FZ-4 | **Ausfall ohne Befund an der Zuleitung: weiterfragen** | Anlass Fehlersuche/Ausfall und AZ-1 bis AZ-4 ohne Befund | Die Führung endet nicht mit „ohne Befund“. Sie stellt die Pflichtfragen F1–F4 und fordert die Unterlagen U1–U2 an (siehe unten). |
 
 ## FZ-4: Pflichtfragen an den Monteur

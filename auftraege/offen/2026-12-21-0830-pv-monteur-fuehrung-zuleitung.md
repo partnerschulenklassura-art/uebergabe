@@ -13,7 +13,7 @@ Arbeitsweise:
 
 Teile:
 1. **FZ-1/FZ-2:** In der AC-Messreihe (`vorgang.ac_zuleitung`) je Messung die Felder `sicherung` (eingesetzt/gezogen) und `messseite` (netzseite/abgangsseite). Maske fragt nach, wenn sie fehlen. Gezogen + abgangsseite → `nicht_bewertbar`, nicht in AZ-1/AZ-2, Hinweis H-AC-FREMDSPANNUNG. Alte Messungen ohne die Felder: wie bisher rechnen, mit Hinweis „Messbedingung nicht erfasst“.
-2. **FZ-3:** Rückfrage „Wert bestätigen oder neu messen“ statt Urteil, Schwellen als Maschinenfelder `diagnose_fz_u_max` und `diagnose_fz_npe_max` (Vorschlagswerte aus den Fachregeln, im Code als „Vorschlag, Bestätigung Andre offen“ kommentieren).
+2. **FZ-3:** Rückfrage „Wert bestätigen oder neu messen“ statt Urteil, Schwellen als Maschinenfelder `diagnose_fz_u_max` und `diagnose_fz_npe_max` mit 253 V und 50 V (von Andre am 21.12.2026 bestätigt).
 3. **FZ-4:** Bei Anlass Fehlersuche und AZ-1 bis AZ-4 ohne Befund: Pflichtfragen F1–F4 und Unterlagen U1 (Logbuch Übergabestation) und U2 (WR-Alarmspeicher) als Monteur-Angaben am Vorgang. Offene Punkte erscheinen in Tafel und PDF, bis sie beantwortet sind. Katalog: Ursache U-AC-NETZEREIGNIS, Maßnahme M-AC-NETZEREIGNIS, Hinweis geringe Last, Texte wörtlich aus den Fachregeln.
 4. **Test** `tests/fuehrung-zuleitung-referenzfall-a-uv3.test.js` mit den Werten aus „Erwartung Referenzfall A, UV 3“, dazu die Gegenprobe mit UV 2. Testdaten nur aus den Fachregeln, keine ausgedachten Messwerte (R1).
 
